@@ -1,0 +1,7 @@
+.container{
+    padding: min(5em, 8%);
+    width: 400px;
+    background-color: aqua;
+    box-shadow: 0 3p 10px gray;
+    border-radius: 1em;
+}
